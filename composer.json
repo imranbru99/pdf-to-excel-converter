@@ -2,7 +2,7 @@
     "$schema": "https://getcomposer.org/schema.json",
     "name": "imranbru99/pdf-to-excel-converter",
     "type": "project",
-    "description": "Built for document pipelines and export handoffs, ClearMill delivers PDF to Excel Converter with a better visual tools screen, admin overview metrics, role-based access, and a copy-paste install guide (solo edition).",
+    "description": "ClearMill is a production-ready PDF to Excel Converter product: crisp user tool screen, admin KPI overview, knowledge base, AI assist hooks, and a unique install path for document pipelines and export handoffs \u2014 Includes /workspace visual stage for PDF to Excel Converter (growth edition).",
     "keywords": [
         "laravel",
         "filament",
